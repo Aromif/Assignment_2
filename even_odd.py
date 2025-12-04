@@ -1,0 +1,11 @@
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print(f"{num} is an even number.")
+else:
+    print(f"{num} is an odd number.")
+
+
+
+#                           using ternary operator to shorten the code
+
+# print(f"{num} is an even number.") if num % 2 == 0 else print(f"{num} is an odd number.")
